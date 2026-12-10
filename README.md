@@ -14,8 +14,8 @@ Jede Dreiergruppe ist ein Kabinett aus Finanz-, Wirtschafts- und Arbeits-/Sozial
 |---|---|---|
 | Lagebild | Beamer | Deutschland 2026 im Viereck, Werte schätzen und aufdecken, Zeitreihen 2015–2026 |
 | Quiz | Team-Geräte | 10 zufällige Fragen: positiv/normativ, Bereiche, Träger, Marktversagen, Zielbeziehungen, Rechnen |
-| Team-Spiel | ein Gerät pro Dreiergruppe | 5 Jahre: verdeckte Ressort-Vorschläge → Kabinettssitzung mit Konfliktanzeige → Beschluss → Bilanz mit Ressort-Punkten und Ergebniscode |
-| Berater | Team-Geräte | Maßnahmenkatalog mit Wirkungsrichtung (sofort / 1 Jahr / langfristig) |
+| Team-Spiel | ein Gerät pro Dreiergruppe | 5 Jahre: verdeckte Ressort-Vorschläge → Kabinettssitzung mit Konfliktanzeige und Budget („Rest nach Auswahl“) → Beschluss inkl. Kredit/Sparpaket bzw. Übertrag/Tilgung → Bilanz mit Ressort-Punkten, Schuldenuhr und Ergebniscode (oben + Pop-up) |
+| Berater | Team-Geräte | Maßnahmenkatalog mit Pfeil-Legende: Richtung = steigt/sinkt, Farbe = gut/schlecht, Größe = Stärke (sofort / 1 Jahr / später) |
 | Vergleich | Beamer | Kurswort für die Krise, Rundentimer, Ergebniscodes eintragen, Rangliste, „Oktogon aufdecken“, Gewichtung aus verschiedenen Blickwinkeln |
 | Quellen & Modell | alle | Alle Quellen mit Links, Erklärung der Rechenregeln |
 
@@ -41,6 +41,7 @@ Alle Daten stehen oben im `<script>`-Teil von `index.html`:
 - `EVENTS`: Krisenereignisse für Runde 3
 - `QUIZ`: Quizfragen
 - `ROLES`: die drei Ressorts mit ihren Zielen
+- `DEBT_START`, `DEBT_BASE_YEAR`, `ZINS`, `KREDIT_RATE`, `SPAR_FX`: Schuldenuhr, Kredit- und Sparpaket-Regeln
 - `PRESETS`: Gewichtungen der Interessengruppen im Vergleich
 
 Lizenzvorschlag: CC BY-SA 4.0.
